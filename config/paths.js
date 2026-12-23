@@ -1,7 +1,6 @@
 import fs from "fs"
 import path from "path"
 
-// eslint-disable-next-line no-undef
 const appDirectory = fs.realpathSync(process.cwd())
 const resolveApp = (relativePath) => path.resolve(appDirectory, relativePath)
 

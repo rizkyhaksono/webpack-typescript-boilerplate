@@ -44,6 +44,8 @@ export default {
 
     // ESLint configuration
     new ESLintPlugin({
+      configType: "flat",
+      extensions: ["js", "jsx", "ts", "tsx"],
       failOnError: false,
       files: [paths.src],
     }),
