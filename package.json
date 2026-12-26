@@ -13,7 +13,7 @@
     "test": "jest"
   },
   "engines": {
-    "node": ">=18.12.0"
+    "node": ">=22.15.0"
   },
   "keywords": [
     "react",
@@ -37,10 +37,10 @@
     "@types/react-dom": "^19.1.1",
     "@typescript-eslint/eslint-plugin": "^8.46.3",
     "@typescript-eslint/parser": "^8.46.3",
-    "copy-webpack-plugin": "^13.0.1",
+    "copy-webpack-plugin": "^14.0.0",
     "cross-env": "^7.0.3",
     "css-loader": "^7.1.2",
-    "css-minimizer-webpack-plugin": "^7.0.2",
+    "css-minimizer-webpack-plugin": "^8.0.0",
     "dotenv-webpack": "^8.1.1",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^10.0.2",
@@ -56,14 +56,14 @@
     "mini-css-extract-plugin": "^2.9.4",
     "prettier": "^3.5.2",
     "style-loader": "^4.0.0",
-    "terser-webpack-plugin": "^5.3.12",
-    "ts-jest": "^29.2.6",
+    "terser-webpack-plugin": "^5.6.1",
+    "ts-jest": "^29.4.15",
     "ts-loader": "^9.5.4",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
-    "webpack": "^5.98.0",
+    "webpack": "^5.114.3",
     "webpack-cli": "^6.0.1",
-    "webpack-dev-server": "^5.2.2",
+    "webpack-dev-server": "^6.4.1",
     "webpack-merge": "^6.0.1"
   }
 }
